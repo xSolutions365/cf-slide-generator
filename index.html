@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cf-slide-generator — Component Showcase</title>
+  <link rel="stylesheet" href="./node_modules/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="./node_modules/reveal.js/plugin/highlight/monokai.css">
+  <link rel="stylesheet" href="./src/index.css">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 1: Cover / Title (Image #1 pattern)  -->
+      <!-- acid left bar, bg image bottom-right, logo -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-acid-bar
+               data-background-image="./assets/images/image11.png"
+               data-background-size="cover"
+               data-background-position="center">
+        <div class="layout-cover">
+          <p class="eyebrow">GenAI Community Talk</p>
+          <h1>Introduction to RAG and LoRA</h1>
+          <p class="author">Sen Lin</p>
+          <img class="logo" src="./assets/images/image3.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 2: Numbered Columns on LIGHT bg       -->
+      <!-- (Image #31 pattern — cloud bg, midnight box)-->
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 2: Numbered Columns on LIGHT bg       -->
+      <!-- (Image #31 pattern — cloud bg, midnight box)-->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-theme="light" data-background-color="#24004C">
+        <div class="layout-numbered-cols">
+          <div class="col-header col-header-light">
+            <h2>Prompt Engineering Examples</h2>
+          </div>
+          <div class="cols cols-5 cols-dark">
+            <div class="col">
+              <span class="col-num">01</span>
+              <h3>Role</h3>
+              <p>Define the role of AI</p>
+              <ul>
+                <li>You are a senior product manager at a leading travel agency.</li>
+              </ul>
+            </div>
+            <div class="col">
+              <span class="col-num">02</span>
+              <h3>Context</h3>
+              <p>Provide background information relevant to the task</p>
+              <ul>
+                <li>You have been assigned to give a tour guide to Edinburgh</li>
+              </ul>
+            </div>
+            <div class="col">
+              <span class="col-num">03</span>
+              <h3>Instruction</h3>
+              <p>Specify the task or action the AI needs to perform</p>
+              <ul>
+                <li>You need to list 5 unique selling points of Edinburgh as a travel destination</li>
+              </ul>
+            </div>
+            <div class="col">
+              <span class="col-num">04</span>
+              <h3>Constraints</h3>
+              <p>Mention any limitations or constraints to be followed</p>
+              <ul>
+                <li>Ensure the points are unique, concise, and appealing to tourists</li>
+              </ul>
+            </div>
+            <div class="col">
+              <span class="col-num">05</span>
+              <h3>Format</h3>
+              <p>Describe how the output should be formatted</p>
+              <ul>
+                <li>Provide your answer in JSON format</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <img src="./assets/images/image3.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 3: Image Cards (Image #4 pattern)     -->
+      <!-- Title bar top, 3 image cards with text+tag  -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-color="#0A0019">
+        <div class="layout-image-cards">
+          <div class="cards-header">
+            <h2>Our Capabilities</h2>
+          </div>
+          <div class="cards">
+            <div class="image-card fragment scale-in">
+              <div class="card-img">
+                <img src="./assets/images/image9.png" alt="Capability 1">
+              </div>
+              <div class="card-body">
+                <h4>AI-Powered Testing</h4>
+                <span class="card-tag">Automation</span>
+              </div>
+            </div>
+            <div class="image-card fragment scale-in">
+              <div class="card-img">
+                <img src="./assets/images/image20.png" alt="Capability 2">
+              </div>
+              <div class="card-body">
+                <h4>Cloud Infrastructure</h4>
+                <span class="card-tag">Platform</span>
+              </div>
+            </div>
+            <div class="image-card fragment scale-in">
+              <div class="card-img">
+                <img src="./assets/images/image17.png" alt="Capability 3">
+              </div>
+              <div class="card-body">
+                <h4>Data Engineering</h4>
+                <span class="card-tag">Analytics</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <img src="./assets/images/image3.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 4: Split Content + Image (Image #5)   -->
+      <!-- Text on midnight left, image on cloud right -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-color="#24004C" style="padding: 0;">
+        <div class="layout-split-image">
+          <div class="split-content">
+            <h2>Mobile Test Automation</h2>
+            <p>An AI-powered system that generates, runs, and self-heals end-to-end mobile tests across iOS and Android platforms.</p>
+          </div>
+          <div class="split-image">
+            <img src="./assets/images/image37.png" alt="Feature image">
+          </div>
+        </div>
+        <div class="slide-footer">
+          <img src="./assets/images/image3.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 5: Section Divider (with wave bg)     -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-image="./assets/images/image7.png"
+               data-background-size="cover"
+               data-background-position="center">
+        <div class="layout-section">
+          <h2>Architecture</h2>
+          <p>How the harness engineering principles apply</p>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 6: Numbered Columns (3-col variant)   -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-color="#24004C">
+        <div class="layout-numbered-cols">
+          <div class="col-header">
+            <h2>Workflow Pipeline</h2>
+          </div>
+          <div class="cols cols-3">
+            <div class="col fragment fade-up">
+              <span class="col-num">01</span>
+              <h3>Generate</h3>
+              <p>AI agent reads BDD feature files, explores the live app, and produces test code</p>
+              <ul>
+                <li>Appium MCP tools</li>
+                <li>Platform-aware prompts</li>
+                <li>Exploration logging</li>
+              </ul>
+            </div>
+            <div class="col fragment fade-up">
+              <span class="col-num">02</span>
+              <h3>Execute</h3>
+              <p>Run generated tests against real devices via BrowserStack</p>
+              <ul>
+                <li>WebDriverIO + Cucumber</li>
+                <li>Parallel execution</li>
+                <li>Multi-platform</li>
+              </ul>
+            </div>
+            <div class="col fragment fade-up">
+              <span class="col-num">03</span>
+              <h3>Heal</h3>
+              <p>Diagnose failures, classify errors, and auto-fix test code</p>
+              <ul>
+                <li>Infra vs logic detection</li>
+                <li>Retry with context</li>
+                <li>File-only tool set</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <img src="./assets/images/image3.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 7: Stats on dark bg                   -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-image="./assets/images/image36.png"
+               data-background-size="cover"
+               data-background-position="center">
+        <h2>Key Metrics</h2>
+        <div class="layout-three-col" style="margin-top: var(--cf-space-xl);">
+          <div class="stat-card brand fragment scale-in">
+            <div class="number">96%</div>
+            <div class="label">Test Pass Rate</div>
+            <div class="sublabel">After self-healing</div>
+          </div>
+          <div class="stat-card success fragment scale-in">
+            <div class="number">10x</div>
+            <div class="label">Faster Generation</div>
+            <div class="sublabel">vs manual test writing</div>
+          </div>
+          <div class="stat-card fragment scale-in">
+            <div class="number">30+</div>
+            <div class="label">Appium Tools</div>
+            <div class="sublabel">via MCP protocol</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 8: Two Column with code               -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-color="#0A0019">
+        <h2>Feature to Test Code</h2>
+        <div class="layout-two-col">
+          <div class="code-block">
+            <div class="code-label">Input: BDD Feature</div>
+            <pre><code class="language-gherkin" data-trim>
+Feature: User Login
+  Scenario: Successful login
+    Given the app is on the welcome screen
+    When the user taps "Log In"
+    And enters valid credentials
+    Then the home screen is displayed
+            </code></pre>
+          </div>
+          <div class="code-block">
+            <div class="code-label">Output: Step Definitions</div>
+            <pre><code class="language-typescript" data-trim>
+Given(/^the app is on the welcome screen$/,
+  async function(this: TestWorld) {
+    const page = new LoginPage(this.driver);
+    await page.waitForVisible();
+});
+
+When(/^the user taps "Log In"$/,
+  async function(this: TestWorld) {
+    await getLogin(this).tapLogIn();
+});
+            </code></pre>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <img src="./assets/images/image3.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 9: Quote on wave bg                   -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-image="./assets/images/image13.png"
+               data-background-size="cover"
+               data-background-position="center">
+        <div class="layout-quote">
+          <blockquote>
+            The harness is everything in the agent system that is not the language model itself.
+          </blockquote>
+          <p class="attribution">&mdash; Anthropic Engineering, 2026</p>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 10: Comparison                        -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-color="#0A0019">
+        <h2>Before &amp; After</h2>
+        <div class="comparison" style="margin-top: var(--cf-space-xl);">
+          <div class="before">
+            <div class="comparison-label">Before</div>
+            <h3>Manual Test Writing</h3>
+            <ul>
+              <li>2-3 days per feature</li>
+              <li>Selector drift breaks tests</li>
+              <li>No self-healing capability</li>
+              <li>Inconsistent across platforms</li>
+            </ul>
+          </div>
+          <div class="after">
+            <div class="comparison-label">After</div>
+            <h3>AI-Generated Tests</h3>
+            <ul>
+              <li>Minutes per feature</li>
+              <li>Agent discovers selectors live</li>
+              <li>Automatic failure recovery</li>
+              <li>Unified iOS + Android pipeline</li>
+            </ul>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <img src="./assets/images/image3.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 11: Split with phone mockup           -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-color="#24004C" style="padding: 0;">
+        <div class="layout-split-image">
+          <div class="split-content">
+            <h2>Cross-Platform Coverage</h2>
+            <p>Test generation works across iOS and Android with platform-specific interaction strategies.</p>
+            <div style="margin-top: var(--cf-space-lg);">
+              <span class="badge badge-acid" style="margin-right: 0.5em;">iOS</span>
+              <span class="badge badge-acid">Android</span>
+            </div>
+          </div>
+          <div class="split-image" style="background: var(--cf-color-midnight);">
+            <img src="./assets/images/image15.png" alt="Phone mockup" style="object-fit: contain; max-height: 80%; width: auto;">
+          </div>
+        </div>
+        <div class="slide-footer">
+          <img src="./assets/images/image3.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 12: Numbered Columns (4-col)          -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-color="#24004C">
+        <div class="layout-numbered-cols">
+          <div class="col-header">
+            <h2>Harness Engineering Principles</h2>
+          </div>
+          <div class="cols cols-4">
+            <div class="col fragment fade-up">
+              <span class="col-num">01</span>
+              <h3>Orchestration</h3>
+              <p>LangGraph state machine controls workflow transitions deterministically</p>
+            </div>
+            <div class="col fragment fade-up">
+              <span class="col-num">02</span>
+              <h3>Action Space</h3>
+              <p>Constrained tool sets per phase prevent categories of mistakes</p>
+            </div>
+            <div class="col fragment fade-up">
+              <span class="col-num">03</span>
+              <h3>Feedback Loops</h3>
+              <p>Test failures feed structured context back to the healing agent</p>
+            </div>
+            <div class="col fragment fade-up">
+              <span class="col-num">04</span>
+              <h3>Observability</h3>
+              <p>Every tool call logged with timing, cost tracked per feature</p>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <img src="./assets/images/image3.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 13: Table on dark bg                  -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-color="#0A0019">
+        <h2>Graph Nodes</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Node</th>
+              <th>Purpose</th>
+              <th>Tools</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>generate_tests</td>
+              <td>AI explores app and writes step definitions</td>
+              <td><span class="badge badge-acid">All MCP</span></td>
+            </tr>
+            <tr>
+              <td>run_tests</td>
+              <td>Execute via WebDriverIO + Cucumber</td>
+              <td><span class="badge badge-purple">CLI</span></td>
+            </tr>
+            <tr>
+              <td>analyze_failure</td>
+              <td>Classify error as infra or logic</td>
+              <td><span class="badge badge-purple">Parser</span></td>
+            </tr>
+            <tr>
+              <td>self_heal</td>
+              <td>Fix test code using error context</td>
+              <td><span class="badge badge-pink">File only</span></td>
+            </tr>
+            <tr>
+              <td>impact_analysis</td>
+              <td>Find specs affected by file changes</td>
+              <td><span class="badge badge-purple">FS</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="slide-footer">
+          <img src="./assets/images/image3.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 14: Horizontal Flow Diagram            -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-color="#0A0019">
+        <h2>Test Pipeline Flow</h2>
+        <div class="flow-grid" style="grid-template-columns: repeat(9, auto); margin-top: var(--cf-space-xl);">
+          <!-- Row 1: left to right -->
+          <div class="flow-node accent fragment fade-up" data-fragment-index="0" style="grid-column:1; grid-row:1;"><h4>Feature Files</h4><p>BDD Gherkin specs</p></div>
+          <span class="flow-arrow fragment fade-up" data-fragment-index="1" style="grid-column:2; grid-row:1;">→</span>
+          <div class="flow-node fragment fade-up" data-fragment-index="1" style="grid-column:3; grid-row:1;"><h4>Discovery</h4><p>Find affected specs</p></div>
+          <span class="flow-arrow fragment fade-up" data-fragment-index="2" style="grid-column:4; grid-row:1;">→</span>
+          <div class="flow-node fragment fade-up" data-fragment-index="2" style="grid-column:5; grid-row:1;"><h4>Generate</h4><p>AI writes step defs</p></div>
+          <span class="flow-arrow fragment fade-up" data-fragment-index="3" style="grid-column:6; grid-row:1;">→</span>
+          <div class="flow-node fragment fade-up" data-fragment-index="3" style="grid-column:7; grid-row:1;"><h4>Execute</h4><p>WDIO on BrowserStack</p></div>
+          <span class="flow-arrow fragment fade-up" data-fragment-index="4" style="grid-column:8; grid-row:1;">→</span>
+          <div class="flow-node fragment fade-up" data-fragment-index="4" style="grid-column:9; grid-row:1;"><h4>Analyze</h4><p>Classify failures</p></div>
+          <!-- Connector: arrow down in last column -->
+          <span class="flow-arrow fragment fade-up" data-fragment-index="5" style="grid-column:9; grid-row:2; padding: 4px 0;">↓</span>
+          <!-- Row 2: right to left (snake) -->
+          <div class="flow-node highlight fragment fade-up" data-fragment-index="5" style="grid-column:9; grid-row:3;"><h4>Heal</h4><p>Auto-fix &amp; retry</p></div>
+          <span class="flow-arrow fragment fade-up" data-fragment-index="6" style="grid-column:8; grid-row:3;">←</span>
+          <div class="flow-node success fragment fade-up" data-fragment-index="6" style="grid-column:7; grid-row:3;"><h4>Report</h4><p>HTML + GitHub PR</p></div>
+          <span class="flow-arrow fragment fade-up" data-fragment-index="7" style="grid-column:6; grid-row:3;">←</span>
+          <div class="flow-node fragment fade-up" data-fragment-index="7" style="grid-column:5; grid-row:3;"><h4>Notify</h4><p>Slack + PagerDuty</p></div>
+          <span class="flow-arrow fragment fade-up" data-fragment-index="8" style="grid-column:4; grid-row:3;">←</span>
+          <div class="flow-node fragment fade-up" data-fragment-index="8" style="grid-column:3; grid-row:3;"><h4>Archive</h4><p>Store artifacts</p></div>
+        </div>
+        <div class="slide-footer">
+          <img src="./assets/images/image3.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 15: Branching Decision Flow            -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-background-color="#24004C">
+        <h2 style="text-align: center;">Failure Routing</h2>
+        <div style="display: flex; flex-direction: column; align-items: center; margin-top: var(--cf-space-xl);">
+          <div class="flow-node accent">
+            <h4>Test Result</h4>
+            <p>Analyze exit code + logs</p>
+          </div>
+          <span class="flow-arrow" style="transform: rotate(90deg); padding: 8px 0;">→</span>
+          <div class="flow-branch" style="width: 80%;">
+            <div>
+              <div class="flow-node success fragment fade-up">
+                <h4>Pass</h4>
+                <p>Generate report &amp; open PR</p>
+              </div>
+            </div>
+            <div>
+              <div class="flow-node highlight fragment fade-up">
+                <h4>Fail — Logic</h4>
+                <p>Self-heal &amp; retry</p>
+              </div>
+            </div>
+            <div>
+              <div class="flow-node fragment fade-up" style="border-color: #f87171; background: rgba(248,113,113,0.08);">
+                <h4>Fail — Infra</h4>
+                <p>Alert team &amp; skip</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <img src="./assets/images/image3.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 16: Light theme — image cards variant -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-theme="light" data-background-color="#F2F2F2">
+        <div class="layout-image-cards">
+          <div class="cards-header">
+            <h2>What We Deliver</h2>
+          </div>
+          <div class="cards">
+            <div class="image-card fragment scale-in">
+              <div class="card-img">
+                <img src="./assets/images/image13.png" alt="Tests">
+              </div>
+              <div class="card-body">
+                <h4>Generated Test Suites</h4>
+                <span class="card-tag">Output</span>
+              </div>
+            </div>
+            <div class="image-card fragment scale-in">
+              <div class="card-img">
+                <img src="./assets/images/image7.png" alt="Reports">
+              </div>
+              <div class="card-body">
+                <h4>HTML Test Reports</h4>
+                <span class="card-tag">Observability</span>
+              </div>
+            </div>
+            <div class="image-card fragment scale-in">
+              <div class="card-img">
+                <img src="./assets/images/image36.png" alt="PRs">
+              </div>
+              <div class="card-body">
+                <h4>Automated Pull Requests</h4>
+                <span class="card-tag">Integration</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slide-footer">
+          <img src="./assets/images/image2.png" alt="CreateFuture">
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════ -->
+      <!-- SLIDE 15: End / Thank You                   -->
+      <!-- ═══════════════════════════════════════════ -->
+      <section data-acid-bar
+               data-background-image="./assets/images/image7.png"
+               data-background-size="cover"
+               data-background-position="center">
+        <div class="layout-end">
+          <h2>Thank you</h2>
+          <img class="logo" src="./assets/images/image18.png" alt="CreateFuture">
+        </div>
+      </section>
+
+    </div>
+  </div>
+  <script src="./cf-slides.config.js"></script>
+  <script src="./node_modules/reveal.js/dist/reveal.js"></script>
+  <script src="./node_modules/reveal.js/plugin/highlight/highlight.js"></script>
+  <script src="./node_modules/reveal.js/plugin/markdown/markdown.js"></script>
+  <script src="./node_modules/reveal.js/plugin/notes/notes.js"></script>
+  <script>
+    var cfg = window.CF_SLIDES_CONFIG || {};
+    Reveal.initialize({
+      width: cfg.width || 1920,
+      height: cfg.height || 1080,
+      margin: cfg.margin != null ? cfg.margin : 0,
+      minScale: cfg.minScale || 0.2,
+      maxScale: cfg.maxScale || 2.0,
+      hash: cfg.hash != null ? cfg.hash : true,
+      history: cfg.history != null ? cfg.history : true,
+      transition: cfg.transition || 'fade',
+      transitionSpeed: cfg.transitionSpeed || 'default',
+      backgroundTransition: cfg.backgroundTransition || 'fade',
+      center: false,
+      controls: cfg.controls != null ? cfg.controls : true,
+      progress: cfg.progress != null ? cfg.progress : true,
+      slideNumber: cfg.slideNumber != null ? cfg.slideNumber : false,
+      showSlideNumber: cfg.showSlideNumber || 'all',
+      jumpToSlide: cfg.jumpToSlide != null ? cfg.jumpToSlide : true,
+      loop: cfg.loop || false,
+      plugins: [RevealHighlight, RevealMarkdown, RevealNotes],
+    }).then(function () {
+      // Acid bar overlay
+      var bar = document.createElement('div');
+      bar.className = 'acid-bar-overlay';
+      document.querySelector('.reveal').appendChild(bar);
+      function sync() {
+        var slide = Reveal.getCurrentSlide();
+        bar.style.display = slide && slide.hasAttribute('data-acid-bar') ? 'block' : 'none';
+      }
+      Reveal.on('slidechanged', sync);
+      sync();
+
+      // Controls size
+      var size = cfg.controlsSize || 'small';
+      var controls = document.querySelector('.reveal .controls');
+      if (controls) controls.setAttribute('data-controls-size', size);
+    });
+  </script>
+</body>
+</html>

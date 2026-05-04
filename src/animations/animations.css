@@ -1,0 +1,125 @@
+/*
+ * Fragment Animations & Slide Transitions
+ *
+ * Custom fragment classes for reveal.js.
+ * Use: <div class="fragment fade-up">
+ *
+ * Available fragments:
+ *   .fade-up         — Slide up from below (default override)
+ *   .scale-in        — Scale from 80% to 100%
+ *   .blur-in         — Blur to sharp
+ *   .slide-left      — Slide in from right
+ *   .slide-right     — Slide in from left
+ *   .highlight-box   — Add accent background on reveal
+ *   .draw-border     — Animate border drawing
+ *   .typewriter      — Typing effect (limited to single line)
+ *   .count-up        — Pair with JS for number animation
+ */
+
+/* ── Fade Up (enhanced default) ── */
+
+.reveal .slides section .fragment.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all var(--cf-transition-slow);
+}
+
+.reveal .slides section .fragment.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Scale In ── */
+
+.reveal .slides section .fragment.scale-in {
+  opacity: 0;
+  transform: scale(0.85);
+  transition: all var(--cf-transition-slow);
+}
+
+.reveal .slides section .fragment.scale-in.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ── Blur In ── */
+
+.reveal .slides section .fragment.blur-in {
+  opacity: 0;
+  filter: blur(8px);
+  transition: all var(--cf-transition-slow);
+}
+
+.reveal .slides section .fragment.blur-in.visible {
+  opacity: 1;
+  filter: blur(0);
+}
+
+/* ── Slide Left (enters from right) ── */
+
+.reveal .slides section .fragment.slide-left {
+  opacity: 0;
+  transform: translateX(60px);
+  transition: all var(--cf-transition-slow);
+}
+
+.reveal .slides section .fragment.slide-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ── Slide Right (enters from left) ── */
+
+.reveal .slides section .fragment.slide-right {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: all var(--cf-transition-slow);
+}
+
+.reveal .slides section .fragment.slide-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ── Highlight Box ── */
+
+.reveal .slides section .fragment.highlight-box {
+  transition: all var(--cf-transition-normal);
+  border-radius: var(--cf-radius-md);
+  padding: 0.15em 0.4em;
+  margin: -0.15em -0.4em;
+}
+
+.reveal .slides section .fragment.highlight-box.visible {
+  background: rgba(196, 255, 53, 0.12);
+}
+
+/* ── Draw Border ── */
+
+.reveal .slides section .fragment.draw-border {
+  border: 2px solid transparent;
+  border-radius: var(--cf-radius-md);
+  padding: var(--cf-space-sm);
+  transition: border-color var(--cf-transition-slow);
+}
+
+.reveal .slides section .fragment.draw-border.visible {
+  border-color: var(--cf-color-accent);
+}
+
+/* ── Stagger children (apply to parent) ── */
+
+.reveal .stagger > .fragment:nth-child(1) { transition-delay: 0ms; }
+.reveal .stagger > .fragment:nth-child(2) { transition-delay: 100ms; }
+.reveal .stagger > .fragment:nth-child(3) { transition-delay: 200ms; }
+.reveal .stagger > .fragment:nth-child(4) { transition-delay: 300ms; }
+.reveal .stagger > .fragment:nth-child(5) { transition-delay: 400ms; }
+.reveal .stagger > .fragment:nth-child(6) { transition-delay: 500ms; }
+.reveal .stagger > .fragment:nth-child(7) { transition-delay: 600ms; }
+.reveal .stagger > .fragment:nth-child(8) { transition-delay: 700ms; }
+
+/* ── Auto-animate helpers ── */
+
+[data-auto-animate] .reveal .slides section {
+  transition-duration: 0.6s;
+}

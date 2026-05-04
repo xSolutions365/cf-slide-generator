@@ -1,0 +1,18 @@
+/*
+ * cf-slide-generator — Main Entry Point
+ *
+ * Import order matters:
+ * 1. Design tokens (variables)
+ * 2. Theme variants
+ * 3. Base typography and resets
+ * 4. Layouts
+ * 5. Elements / components
+ * 6. Animations
+ */
+
+@import './themes/tokens.css';
+@import './themes/light.css';
+@import './themes/base.css';
+@import './layouts/layouts.css';
+@import './elements/elements.css';
+@import './animations/animations.css';

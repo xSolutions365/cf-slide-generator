@@ -1,0 +1,547 @@
+/*
+ * Slide Layouts
+ *
+ * Apply to a <section> or a wrapper <div> inside <section>.
+ * Layouts are orthogonal to elements — any element works inside any layout.
+ *
+ * Available layouts:
+ *   .layout-title       — Title/cover slide with centered content
+ *   .layout-section     — Section divider with accent border
+ *   .layout-two-col     — Two equal columns
+ *   .layout-two-col-wide-left  — 60/40 split
+ *   .layout-two-col-wide-right — 40/60 split
+ *   .layout-three-col   — Three equal columns
+ *   .layout-media-left  — Image left, text right
+ *   .layout-media-right — Text left, image right
+ *   .layout-top-bottom  — Content stacked vertically with gap
+ *   .layout-centered    — Vertically and horizontally centered
+ *   .layout-quote       — Large centered quotation
+ *   .layout-end         — Closing/thank-you slide
+ */
+
+/* ── Title / Cover ── */
+
+.reveal .layout-title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+}
+
+.reveal .layout-title h1 {
+  font-size: var(--cf-font-size-4xl);
+  text-align: center;
+  margin-bottom: var(--cf-space-md);
+}
+
+.reveal .layout-title .subtitle {
+  font-size: var(--cf-font-size-xl);
+  color: var(--cf-color-accent-light);
+  font-weight: var(--cf-font-weight-medium);
+}
+
+.reveal .layout-title .meta {
+  margin-top: var(--cf-space-2xl);
+  font-size: var(--cf-font-size-sm);
+  color: var(--cf-color-text-muted);
+}
+
+/* ── Section Divider ── */
+
+.reveal .layout-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+.reveal .layout-section h2 {
+  font-size: 96px !important;
+  border-left: 6px solid #C4FF35;
+  padding-left: 30px;
+}
+
+.reveal .layout-section p {
+  padding-left: 36px;
+  color: #b8b0c4 !important;
+  font-size: 36px;
+}
+
+/* ── Two Columns ── */
+
+.reveal .layout-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--cf-space-2xl);
+  align-items: start;
+  height: 100%;
+}
+
+.reveal .layout-two-col-wide-left {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: var(--cf-space-2xl);
+  align-items: start;
+  height: 100%;
+}
+
+.reveal .layout-two-col-wide-right {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: var(--cf-space-2xl);
+  align-items: start;
+  height: 100%;
+}
+
+/* ── Three Columns ── */
+
+.reveal .layout-three-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--cf-space-xl);
+  align-items: start;
+}
+
+/* ── Media + Text ── */
+
+.reveal .layout-media-left {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: var(--cf-space-2xl);
+  align-items: center;
+  height: 100%;
+}
+
+.reveal .layout-media-right {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: var(--cf-space-2xl);
+  align-items: center;
+  height: 100%;
+}
+
+.reveal .layout-media-left img,
+.reveal .layout-media-right img {
+  width: 100%;
+  border-radius: var(--cf-radius-lg);
+}
+
+/* ── Top + Bottom (heading above, content below) ── */
+
+.reveal .layout-top-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: var(--cf-space-xl);
+  height: 100%;
+}
+
+.reveal .layout-top-bottom > :first-child {
+  flex-shrink: 0;
+}
+
+.reveal .layout-top-bottom > :last-child {
+  flex: 1;
+}
+
+/* ── Centered ── */
+
+.reveal .layout-centered {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+}
+
+/* ── Quote ── */
+
+.reveal .layout-quote {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+  padding: var(--cf-space-3xl);
+}
+
+.reveal .layout-quote blockquote {
+  background: none;
+  border-left: none;
+  font-size: 48px;
+  line-height: 1.4;
+  max-width: 80%;
+  text-align: center;
+}
+
+.reveal .layout-quote .attribution {
+  margin-top: 30px;
+  font-size: 28px;
+  color: #b8b0c4 !important;
+  font-style: normal;
+}
+
+/* ── End / Thank You ── */
+
+.reveal .layout-end {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 80px 100px 80px 120px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.reveal .layout-end h2 {
+  font-size: 120px !important;
+  text-align: left;
+}
+
+.reveal .layout-end .logo {
+  position: absolute;
+  bottom: 50px;
+  left: 120px;
+  height: 50px;
+  width: auto;
+  border-radius: 0 !important;
+  object-fit: contain;
+}
+
+/* ── Column-spanning header (use inside grid layouts) ── */
+
+.reveal .col-span-all {
+  grid-column: 1 / -1;
+}
+
+/* ═══════════════════════════════════════════════════════ */
+/* BRANDED LAYOUTS — with background images & accents     */
+/* ═══════════════════════════════════════════════════════ */
+
+/* ── Title Cover (acid left bar + bg image) ── */
+
+.reveal section:has(.layout-cover),
+.reveal section:has(.layout-end),
+.reveal section:has(.layout-numbered-cols) {
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+.reveal .layout-cover {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 80px 100px 80px 120px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* Acid bar — viewport-level overlay (outside .slides to avoid letterbox gaps).
+   Managed via JS: shown when current slide has [data-acid-bar].
+   The .acid-bar div inside sections is hidden; it existed for the old approach. */
+.reveal .acid-bar-overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 10px;
+  background: #C4FF35;
+  z-index: 100;
+  pointer-events: none;
+  display: none;
+}
+
+.reveal .slides section .acid-bar {
+  display: none;
+}
+
+.reveal .layout-cover .eyebrow {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #FFFFFF !important;
+  margin-bottom: 50px;
+  letter-spacing: 0.02em;
+}
+
+.reveal .layout-cover h1 {
+  font-size: 120px !important;
+  line-height: 1.05;
+  max-width: 70%;
+  color: #FFFFFF !important;
+}
+
+.reveal .layout-cover .author {
+  margin-top: 50px;
+  font-size: 32px;
+  color: #F2F2F2 !important;
+  font-weight: 300;
+}
+
+.reveal .layout-cover .logo {
+  position: absolute;
+  bottom: 40px;
+  left: 120px;
+  height: 40px;
+  width: auto;
+  border-radius: 0 !important;
+  object-fit: contain;
+}
+
+/* ── Numbered Columns (acid numbered squares + dividers) ── */
+
+.reveal .layout-numbered-cols {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.reveal .layout-numbered-cols .col-header {
+  padding: 60px 80px 0 80px;
+  margin-bottom: 30px;
+}
+
+.reveal .layout-numbered-cols .col-header.col-header-light {
+  background: #F2F2F2;
+  padding-bottom: 30px;
+  margin-bottom: 0;
+}
+
+.reveal .layout-numbered-cols .cols {
+  display: grid;
+  gap: 0;
+  flex: 1;
+}
+
+.reveal .layout-numbered-cols .cols:not(.cols-dark) {
+  padding: 0 80px;
+}
+
+.reveal .layout-numbered-cols .cols.cols-5 {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.reveal .layout-numbered-cols .cols.cols-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.reveal .layout-numbered-cols .cols.cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.reveal .layout-numbered-cols .col {
+  padding: 30px;
+  border-right: 1px solid rgba(255,255,255,0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+.reveal .layout-numbered-cols .col:last-child {
+  border-right: none;
+}
+
+.reveal .layout-numbered-cols .col-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  background: #C4FF35;
+  color: #0A0019 !important;
+  font-family: 'Syne', sans-serif !important;
+  font-weight: 700;
+  font-size: 32px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  flex-shrink: 0;
+}
+
+.reveal .layout-numbered-cols .col h3 {
+  font-size: 40px !important;
+  margin-bottom: 16px;
+}
+
+.reveal .layout-numbered-cols .col p {
+  font-size: 26px;
+  color: #b8b0c4 !important;
+  line-height: 1.5;
+}
+
+.reveal .layout-numbered-cols .col ul {
+  margin-left: 16px;
+  padding-left: 0;
+}
+
+.reveal .layout-numbered-cols .col li {
+  color: #b8b0c4 !important;
+  font-size: 24px;
+}
+
+/* Dark columns on light background — full bleed to all edges */
+.reveal .layout-numbered-cols .cols.cols-dark {
+  background: #24004C;
+  border-radius: 0;
+  padding: 30px 80px 60px;
+  margin: 0;
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.reveal .layout-numbered-cols .cols.cols-dark .col {
+  border-right-color: rgba(255,255,255,0.12);
+}
+
+.reveal .layout-numbered-cols .cols.cols-dark .col h3 {
+  color: #FFFFFF !important;
+}
+
+.reveal .layout-numbered-cols .cols.cols-dark .col p,
+.reveal .layout-numbered-cols .cols.cols-dark .col li {
+  color: #b8b0c4 !important;
+}
+
+/* ── Image Cards Row (3-up with image + text + pink accent) ── */
+
+.reveal .layout-image-cards {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.reveal .layout-image-cards .cards-header {
+  margin-bottom: 40px;
+}
+
+.reveal .layout-image-cards .cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  flex: 1;
+  align-content: start;
+}
+
+.reveal .layout-image-cards .image-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.reveal .layout-image-cards .image-card .card-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #F2F2F2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.reveal .layout-image-cards .image-card .card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.reveal .layout-image-cards .image-card .card-body {
+  background: #FFFFFF;
+  padding: 24px;
+}
+
+.reveal .layout-image-cards .image-card .card-body h4 {
+  font-family: 'Montserrat', sans-serif !important;
+  color: #0A0019 !important;
+  font-size: 32px;
+  font-weight: 700 !important;
+  margin-bottom: 12px;
+}
+
+.reveal .layout-image-cards .image-card .card-tag {
+  display: inline-block;
+  background: #FE7AF6;
+  color: #0A0019 !important;
+  font-size: 22px;
+  font-weight: 500;
+  padding: 6px 16px;
+  border-radius: 4px;
+}
+
+/* ── Split Content + Image (text left, large image right) ── */
+
+.reveal .layout-split-image {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100%;
+  gap: 0;
+  padding: 0;
+}
+
+.reveal .layout-split-image .split-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px;
+  background: #24004C;
+}
+
+.reveal .layout-split-image .split-content .logo-sm {
+  height: 50px;
+  width: auto;
+  margin-bottom: 50px;
+  border-radius: 0 !important;
+  object-fit: contain;
+  align-self: flex-start;
+}
+
+.reveal .layout-split-image .split-content h2 {
+  font-size: 64px !important;
+  margin-bottom: 24px;
+}
+
+.reveal .layout-split-image .split-content p {
+  color: #b8b0c4 !important;
+  font-size: 28px;
+  line-height: 1.6;
+}
+
+.reveal .layout-split-image .split-image {
+  background: #F2F2F2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.reveal .layout-split-image .split-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+/* ── Footer bar (logo bottom-right, slide number bottom-left) ── */
+
+.reveal .slide-footer {
+  position: absolute;
+  bottom: 30px;
+  right: 50px;
+  height: 30px;
+}
+
+.reveal .slide-footer img {
+  height: 100%;
+  width: auto;
+  border-radius: 0 !important;
+  object-fit: contain;
+}

@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cf-slide-generator — Layout Catalog</title>
+  <link rel="stylesheet" href="./node_modules/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="./node_modules/reveal.js/plugin/highlight/monokai.css">
+  <link rel="stylesheet" href="./src/index.css">
+  <style>
+    .reveal .catalog-label {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 20px;
+      color: #C4FF35 !important;
+      background: rgba(10, 0, 25, 0.7);
+      padding: 6px 14px;
+      border-radius: 6px;
+      z-index: 200;
+      pointer-events: none;
+    }
+    .reveal .code-slide { text-align: left; }
+    .reveal .code-slide h3 { font-size: 36px; margin-bottom: 20px; }
+    .reveal .code-slide pre { max-height: 800px; }
+    .reveal .code-slide pre code { font-size: 18px; line-height: 1.5; }
+    .reveal .code-slide .hint {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 20px;
+      color: #b8b0c4;
+      margin-top: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ═══ TOC ═══ -->
+      <section data-background-color="#0A0019">
+        <div class="layout-centered">
+          <h1>Layout Catalog</h1>
+          <p class="text-muted" style="font-size: 28px;">Navigate right for layouts. Press down on any layout to see its HTML code.</p>
+          <div style="margin-top: var(--cf-space-2xl); text-align: left; max-width: 800px;">
+            <ol style="columns: 2; column-gap: 60px;">
+              <li>Cover</li>
+              <li>Section Divider</li>
+              <li>Two Columns</li>
+              <li>Three Columns</li>
+              <li>Numbered Columns</li>
+              <li>Numbered Columns (light)</li>
+              <li>Image Cards</li>
+              <li>Split Image</li>
+              <li>Quote</li>
+              <li>Comparison</li>
+              <li>Table</li>
+              <li>End / Thank You</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ 1. COVER ═══ -->
+      <section>
+        <section data-background-image="./assets/images/image11.png"
+                 data-background-size="cover" data-background-position="center">
+          <span class="catalog-label">layout-cover + data-acid-bar</span>
+          <div class="layout-cover">
+            <p class="eyebrow">GenAI Community Talk</p>
+            <h1>Introduction to RAG and LoRA</h1>
+            <p class="author">Speaker Name</p>
+            <img class="logo" src="./assets/images/image3.png" alt="CreateFuture">
+          </div>
+        </section>
+        <section data-background-color="#0A0019">
+          <div class="code-slide">
+            <h3>layout-cover</h3>
+            <pre><code class="language-html" data-trim data-noescape>
+&lt;section data-acid-bar
+         data-background-image="../../assets/images/image11.png"
+         data-background-size="cover"
+         data-background-position="center"&gt;
+  &lt;div class="layout-cover"&gt;
+    &lt;p class="eyebrow"&gt;YOUR EYEBROW&lt;/p&gt;
+    &lt;h1&gt;Your Title&lt;/h1&gt;
+    &lt;p class="author"&gt;Your Name&lt;/p&gt;
+    &lt;img class="logo" src="../../assets/images/image3.png" alt="CreateFuture"&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+            </code></pre>
+            <p class="hint">Requires: data-acid-bar, background image. Logo is bottom-left inside the layout.</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══ 2. SECTION DIVIDER ═══ -->
+      <section>
+        <section data-background-image="./assets/images/image7.png"
+                 data-background-size="cover" data-background-position="center">
+          <span class="catalog-label">layout-section</span>
+          <div class="layout-section">
+            <h2>Section Title</h2>
+            <p>Optional subtitle or description</p>
+          </div>
+        </section>
+        <section data-background-color="#0A0019">
+          <div class="code-slide">
+            <h3>layout-section</h3>
+            <pre><code class="language-html" data-trim data-noescape>
+&lt;section data-background-image="../../assets/images/image7.png"
+         data-background-size="cover"
+         data-background-position="center"&gt;
+  &lt;div class="layout-section"&gt;
+    &lt;h2&gt;Section Title&lt;/h2&gt;
+    &lt;p&gt;Optional description&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+            </code></pre>
+            <p class="hint">No footer needed. Use a wave/abstract background image.</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══ 3. TWO COLUMNS ═══ -->
+      <section>
+        <section data-background-color="#0A0019">
+          <span class="catalog-label">layout-two-col</span>
+          <h2>Two Column Layout</h2>
+          <div class="layout-two-col">
+            <div>
+              <h3>Left Column</h3>
+              <p>Content for the left side with supporting details.</p>
+              <ul>
+                <li>Point one</li>
+                <li>Point two</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Right Column</h3>
+              <p>Content for the right side with supporting details.</p>
+              <ul>
+                <li>Point one</li>
+                <li>Point two</li>
+              </ul>
+            </div>
+          </div>
+          <div class="slide-footer"><img src="./assets/images/image3.png" alt="CreateFuture"></div>
+        </section>
+        <section data-background-color="#0A0019">
+          <div class="code-slide">
+            <h3>layout-two-col</h3>
+            <pre><code class="language-html" data-trim data-noescape>
+&lt;section data-background-color="#0A0019"&gt;
+  &lt;h2&gt;Title&lt;/h2&gt;
+  &lt;div class="layout-two-col"&gt;
+    &lt;div&gt;Left content&lt;/div&gt;
+    &lt;div&gt;Right content&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="slide-footer"&gt;
+    &lt;img src="../../assets/images/image3.png" alt="CreateFuture"&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+            </code></pre>
+            <p class="hint">Variants: layout-two-col-wide-left (60/40), layout-two-col-wide-right (40/60)</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══ 4. THREE COLUMNS + STATS ═══ -->
+      <section>
+        <section data-background-image="./assets/images/image36.png"
+                 data-background-size="cover" data-background-position="center">
+          <span class="catalog-label">layout-three-col + stat-card</span>
+          <h2>Key Metrics</h2>
+          <div class="layout-three-col" style="margin-top: var(--cf-space-xl);">
+            <div class="stat-card brand">
+              <div class="number">96%</div>
+              <div class="label">Pass Rate</div>
+              <div class="sublabel">After healing</div>
+            </div>
+            <div class="stat-card success">
+              <div class="number">10x</div>
+              <div class="label">Faster</div>
+              <div class="sublabel">vs manual</div>
+            </div>
+            <div class="stat-card">
+              <div class="number">30+</div>
+              <div class="label">Tools</div>
+              <div class="sublabel">MCP protocol</div>
+            </div>
+          </div>
+        </section>
+        <section data-background-color="#0A0019">
+          <div class="code-slide">
+            <h3>layout-three-col + stat-card</h3>
+            <pre><code class="language-html" data-trim data-noescape>
+&lt;section data-background-color="#0A0019"&gt;
+  &lt;h2&gt;Metrics&lt;/h2&gt;
+  &lt;div class="layout-three-col"&gt;
+    &lt;div class="stat-card brand"&gt;
+      &lt;div class="number"&gt;96%&lt;/div&gt;
+      &lt;div class="label"&gt;Label&lt;/div&gt;
+      &lt;div class="sublabel"&gt;Context&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;!-- repeat 2 more --&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+            </code></pre>
+            <p class="hint">stat-card variants: (default)=acid, brand, success, warning, danger</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══ 5. NUMBERED COLS (dark) ═══ -->
+      <section>
+        <section data-background-color="#24004C">
+          <span class="catalog-label">layout-numbered-cols (dark)</span>
+          <div class="layout-numbered-cols">
+            <div class="col-header"><h2>Pipeline Steps</h2></div>
+            <div class="cols cols-3">
+              <div class="col">
+                <span class="col-num">01</span>
+                <h3>Generate</h3>
+                <p>AI reads BDD features and produces test code</p>
+              </div>
+              <div class="col">
+                <span class="col-num">02</span>
+                <h3>Execute</h3>
+                <p>Run tests on real devices via BrowserStack</p>
+              </div>
+              <div class="col">
+                <span class="col-num">03</span>
+                <h3>Heal</h3>
+                <p>Auto-fix failures with structured context</p>
+              </div>
+            </div>
+          </div>
+          <div class="slide-footer"><img src="./assets/images/image3.png" alt="CreateFuture"></div>
+        </section>
+        <section data-background-color="#0A0019">
+          <div class="code-slide">
+            <h3>layout-numbered-cols (dark)</h3>
+            <pre><code class="language-html" data-trim data-noescape>
+&lt;section data-background-color="#24004C"&gt;
+  &lt;div class="layout-numbered-cols"&gt;
+    &lt;div class="col-header"&gt;&lt;h2&gt;Title&lt;/h2&gt;&lt;/div&gt;
+    &lt;div class="cols cols-3"&gt;
+      &lt;div class="col"&gt;
+        &lt;span class="col-num"&gt;01&lt;/span&gt;
+        &lt;h3&gt;Name&lt;/h3&gt;
+        &lt;p&gt;Description&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;!-- repeat --&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+            </code></pre>
+            <p class="hint">Background: #24004C. Column counts: cols-3, cols-4, cols-5</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══ 6. NUMBERED COLS (light header) ═══ -->
+      <section>
+        <section data-theme="light" data-background-color="#24004C">
+          <span class="catalog-label">layout-numbered-cols (light + cols-dark)</span>
+          <div class="layout-numbered-cols">
+            <div class="col-header col-header-light"><h2>Five Steps</h2></div>
+            <div class="cols cols-5 cols-dark">
+              <div class="col"><span class="col-num">01</span><h3>Role</h3><p>Define the AI role</p></div>
+              <div class="col"><span class="col-num">02</span><h3>Context</h3><p>Background info</p></div>
+              <div class="col"><span class="col-num">03</span><h3>Instruction</h3><p>The task</p></div>
+              <div class="col"><span class="col-num">04</span><h3>Constraints</h3><p>Limitations</p></div>
+              <div class="col"><span class="col-num">05</span><h3>Format</h3><p>Output format</p></div>
+            </div>
+          </div>
+        </section>
+        <section data-background-color="#0A0019">
+          <div class="code-slide">
+            <h3>layout-numbered-cols (light header)</h3>
+            <pre><code class="language-html" data-trim data-noescape>
+&lt;section data-theme="light" data-background-color="#24004C"&gt;
+  &lt;div class="layout-numbered-cols"&gt;
+    &lt;div class="col-header col-header-light"&gt;
+      &lt;h2&gt;Title&lt;/h2&gt;
+    &lt;/div&gt;
+    &lt;div class="cols cols-5 cols-dark"&gt;
+      &lt;div class="col"&gt;
+        &lt;span class="col-num"&gt;01&lt;/span&gt;
+        &lt;h3&gt;Name&lt;/h3&gt;&lt;p&gt;Desc&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;!-- repeat --&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+            </code></pre>
+            <p class="hint">data-theme="light", background #24004C, add col-header-light and cols-dark classes</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══ 7. IMAGE CARDS ═══ -->
+      <section>
+        <section data-background-color="#0A0019">
+          <span class="catalog-label">layout-image-cards</span>
+          <div class="layout-image-cards">
+            <div class="cards-header"><h2>Our Capabilities</h2></div>
+            <div class="cards">
+              <div class="image-card">
+                <div class="card-img"><img src="./assets/images/image9.png" alt=""></div>
+                <div class="card-body"><h4>AI Testing</h4><span class="card-tag">Automation</span></div>
+              </div>
+              <div class="image-card">
+                <div class="card-img"><img src="./assets/images/image20.png" alt=""></div>
+                <div class="card-body"><h4>Cloud Infra</h4><span class="card-tag">Platform</span></div>
+              </div>
+              <div class="image-card">
+                <div class="card-img"><img src="./assets/images/image17.png" alt=""></div>
+                <div class="card-body"><h4>Data Engineering</h4><span class="card-tag">Analytics</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="slide-footer"><img src="./assets/images/image3.png" alt="CreateFuture"></div>
+        </section>
+        <section data-background-color="#0A0019">
+          <div class="code-slide">
+            <h3>layout-image-cards</h3>
+            <pre><code class="language-html" data-trim data-noescape>
+&lt;section data-background-color="#0A0019"&gt;
+  &lt;div class="layout-image-cards"&gt;
+    &lt;div class="cards-header"&gt;&lt;h2&gt;Title&lt;/h2&gt;&lt;/div&gt;
+    &lt;div class="cards"&gt;
+      &lt;div class="image-card"&gt;
+        &lt;div class="card-img"&gt;&lt;img src="./assets/photo.png"&gt;&lt;/div&gt;
+        &lt;div class="card-body"&gt;
+          &lt;h4&gt;Name&lt;/h4&gt;
+          &lt;span class="card-tag"&gt;Tag&lt;/span&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;!-- repeat 2 more --&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+            </code></pre>
+            <p class="hint">Light variant: data-theme="light" data-background-color="#F2F2F2", use image2.png for footer</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══ 8. SPLIT IMAGE ═══ -->
+      <section>
+        <section data-background-color="#24004C" style="padding: 0;">
+          <span class="catalog-label">layout-split-image</span>
+          <div class="layout-split-image">
+            <div class="split-content">
+              <h2>Feature Highlight</h2>
+              <p>Text on the left with a large image on the right. Full-bleed layout.</p>
+            </div>
+            <div class="split-image">
+              <img src="./assets/images/image37.png" alt="">
+            </div>
+          </div>
+          <div class="slide-footer"><img src="./assets/images/image3.png" alt="CreateFuture"></div>
+        </section>
+        <section data-background-color="#0A0019">
+          <div class="code-slide">
+            <h3>layout-split-image</h3>
+            <pre><code class="language-html" data-trim data-noescape>
+&lt;section data-background-color="#24004C" style="padding: 0;"&gt;
+  &lt;div class="layout-split-image"&gt;
+    &lt;div class="split-content"&gt;
+      &lt;h2&gt;Title&lt;/h2&gt;
+      &lt;p&gt;Description&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="split-image"&gt;
+      &lt;img src="./assets/photo.png"&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+            </code></pre>
+            <p class="hint">MUST use style="padding: 0;" and background #24004C for full-bleed</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══ 9. QUOTE ═══ -->
+      <section>
+        <section data-background-image="./assets/images/image13.png"
+                 data-background-size="cover" data-background-position="center">
+          <span class="catalog-label">layout-quote</span>
+          <div class="layout-quote">
+            <blockquote>The harness is everything in the agent system that is not the language model itself.</blockquote>
+            <p class="attribution">&mdash; Anthropic Engineering, 2026</p>
+          </div>
+        </section>
+        <section data-background-color="#0A0019">
+          <div class="code-slide">
+            <h3>layout-quote</h3>
+            <pre><code class="language-html" data-trim data-noescape>
+&lt;section data-background-image="../../assets/images/image13.png"
+         data-background-size="cover"
+         data-background-position="center"&gt;
+  &lt;div class="layout-quote"&gt;
+    &lt;blockquote&gt;Your quote here.&lt;/blockquote&gt;
+    &lt;p class="attribution"&gt;&amp;mdash; Author, Year&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+            </code></pre>
+            <p class="hint">No footer needed. Background image recommended.</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══ 10. COMPARISON ═══ -->
+      <section>
+        <section data-background-color="#0A0019">
+          <span class="catalog-label">comparison</span>
+          <h2>Before &amp; After</h2>
+          <div class="comparison" style="margin-top: var(--cf-space-xl);">
+            <div class="before">
+              <div class="comparison-label">Before</div>
+              <h3>Manual Testing</h3>
+              <ul><li>2-3 days per feature</li><li>Selector drift</li><li>No self-healing</li></ul>
+            </div>
+            <div class="after">
+              <div class="comparison-label">After</div>
+              <h3>AI-Generated</h3>
+              <ul><li>Minutes per feature</li><li>Live selectors</li><li>Auto recovery</li></ul>
+            </div>
+          </div>
+          <div class="slide-footer"><img src="./assets/images/image3.png" alt="CreateFuture"></div>
+        </section>
+        <section data-background-color="#0A0019">
+          <div class="code-slide">
+            <h3>comparison</h3>
+            <pre><code class="language-html" data-trim data-noescape>
+&lt;section data-background-color="#0A0019"&gt;
+  &lt;h2&gt;Before &amp;amp; After&lt;/h2&gt;
+  &lt;div class="comparison"&gt;
+    &lt;div class="before"&gt;
+      &lt;div class="comparison-label"&gt;Before&lt;/div&gt;
+      &lt;h3&gt;Old&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;...&lt;/li&gt;&lt;/ul&gt;
+    &lt;/div&gt;
+    &lt;div class="after"&gt;
+      &lt;div class="comparison-label"&gt;After&lt;/div&gt;
+      &lt;h3&gt;New&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;...&lt;/li&gt;&lt;/ul&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+            </code></pre>
+            <p class="hint">.before = red accent, .after = green accent</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══ 11. TABLE ═══ -->
+      <section>
+        <section data-background-color="#0A0019">
+          <span class="catalog-label">table (auto-styled)</span>
+          <h2>Data Table</h2>
+          <table>
+            <thead><tr><th>Node</th><th>Purpose</th><th>Tools</th></tr></thead>
+            <tbody>
+              <tr><td>generate</td><td>Write step definitions</td><td><span class="badge badge-acid">MCP</span></td></tr>
+              <tr><td>run_tests</td><td>Execute via WDIO</td><td><span class="badge badge-purple">CLI</span></td></tr>
+              <tr><td>self_heal</td><td>Fix broken tests</td><td><span class="badge badge-pink">File</span></td></tr>
+            </tbody>
+          </table>
+          <div class="slide-footer"><img src="./assets/images/image3.png" alt="CreateFuture"></div>
+        </section>
+        <section data-background-color="#0A0019">
+          <div class="code-slide">
+            <h3>table</h3>
+            <pre><code class="language-html" data-trim data-noescape>
+&lt;section data-background-color="#0A0019"&gt;
+  &lt;h2&gt;Title&lt;/h2&gt;
+  &lt;table&gt;
+    &lt;thead&gt;&lt;tr&gt;&lt;th&gt;Col&lt;/th&gt;&lt;th&gt;Col&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;Data&lt;/td&gt;&lt;td&gt;&lt;span class="badge badge-acid"&gt;Tag&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/section&gt;
+            </code></pre>
+            <p class="hint">Tables are auto-styled by base.css. Badges work inside cells.</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- ═══ 12. END ═══ -->
+      <section>
+        <section data-background-image="./assets/images/image7.png"
+                 data-background-size="cover" data-background-position="center">
+          <span class="catalog-label">layout-end + data-acid-bar</span>
+          <div class="layout-end">
+            <h2>Thank you</h2>
+            <img class="logo" src="./assets/images/image18.png" alt="CreateFuture">
+          </div>
+        </section>
+        <section data-background-color="#0A0019">
+          <div class="code-slide">
+            <h3>layout-end</h3>
+            <pre><code class="language-html" data-trim data-noescape>
+&lt;section data-acid-bar
+         data-background-image="../../assets/images/image7.png"
+         data-background-size="cover"
+         data-background-position="center"&gt;
+  &lt;div class="layout-end"&gt;
+    &lt;h2&gt;Thank you&lt;/h2&gt;
+    &lt;img class="logo" src="../../assets/images/image18.png" alt="CreateFuture"&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+            </code></pre>
+            <p class="hint">Requires: data-acid-bar. Uses image18.png (logo with tagline).</p>
+          </div>
+        </section>
+      </section>
+
+    </div>
+  </div>
+  <script src="./node_modules/reveal.js/dist/reveal.js"></script>
+  <script src="./node_modules/reveal.js/plugin/highlight/highlight.js"></script>
+  <script src="./node_modules/reveal.js/plugin/notes/notes.js"></script>
+  <script>
+    Reveal.initialize({
+      width: 1920,
+      height: 1080,
+      margin: 0,
+      minScale: 0.2,
+      maxScale: 2.0,
+      hash: true,
+      history: true,
+      transition: 'fade',
+      transitionSpeed: 'default',
+      backgroundTransition: 'fade',
+      center: false,
+      slideNumber: 'c/t',
+      showSlideNumber: 'all',
+      jumpToSlide: true,
+      plugins: [RevealHighlight, RevealNotes],
+    }).then(function () {
+      var bar = document.createElement('div');
+      bar.className = 'acid-bar-overlay';
+      document.querySelector('.reveal').appendChild(bar);
+      function sync() {
+        var slide = Reveal.getCurrentSlide();
+        bar.style.display = slide && slide.hasAttribute('data-acid-bar') ? 'block' : 'none';
+      }
+      Reveal.on('slidechanged', sync);
+      sync();
+    });
+  </script>
+</body>
+</html>

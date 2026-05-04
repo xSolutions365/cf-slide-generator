@@ -1,0 +1,539 @@
+/*
+ * Reusable Elements / Components
+ *
+ * Drop these inside any layout. They are self-contained and composable.
+ *
+ * Available elements:
+ *   .card             — Surface container with border
+ *   .card-highlight   — Card with accent top border
+ *   .stat-card        — Big number + label
+ *   .callout          — Highlighted info box
+ *   .callout-warning  — Warning variant
+ *   .callout-danger   — Error/danger variant
+ *   .callout-success  — Success variant
+ *   .badge            — Inline tag/label
+ *   .pill             — Rounded status indicator
+ *   .icon-row         — Horizontal icon + text pairs
+ *   .step-list        — Numbered process steps (horizontal)
+ *   .step-list-vertical — Numbered process steps (vertical)
+ *   .timeline         — Vertical timeline with dots
+ *   .comparison       — Before/after or vs comparison
+ *   .code-block       — Labeled code snippet
+ *   .avatar           — Circular image for team slides
+ *   .progress-bar     — Visual percentage bar
+ *   .tag-list         — Horizontal list of tags
+ */
+
+/* ── Card ── */
+
+.reveal .card {
+  background: var(--cf-color-surface);
+  border: 1px solid var(--cf-color-border);
+  border-radius: var(--cf-radius-lg);
+  padding: var(--cf-space-lg);
+}
+
+.reveal .card-highlight {
+  background: var(--cf-color-surface);
+  border: 1px solid var(--cf-color-border);
+  border-top: 3px solid var(--cf-color-accent);
+  border-radius: var(--cf-radius-lg);
+  padding: var(--cf-space-lg);
+}
+
+.reveal .card h3,
+.reveal .card-highlight h3 {
+  margin-top: 0;
+  margin-bottom: var(--cf-space-sm);
+}
+
+/* ── Stat Card ── */
+
+.reveal .stat-card {
+  background: var(--cf-color-surface);
+  border: 1px solid var(--cf-color-border);
+  border-radius: 16px;
+  padding: 50px 40px;
+  text-align: center;
+}
+
+.reveal .stat-card .number {
+  font-family: 'Syne', sans-serif !important;
+  font-size: 80px;
+  font-weight: 700;
+  color: var(--cf-color-accent);
+  line-height: 1;
+  margin-bottom: 16px;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.reveal .stat-card .label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 32px;
+  color: #F2F2F2;
+  font-weight: 500;
+}
+
+.reveal .stat-card .sublabel {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  font-weight: 300;
+  color: #7a7088;
+  margin-top: 8px;
+}
+
+.reveal .stat-card.brand .number { color: var(--cf-color-brand); }
+.reveal .stat-card.success .number { color: var(--cf-color-success); }
+.reveal .stat-card.warning .number { color: var(--cf-color-warning); }
+.reveal .stat-card.danger .number { color: var(--cf-color-danger); }
+
+/* ── Callout ── */
+
+.reveal .callout {
+  background: var(--cf-color-surface);
+  border-left: 4px solid var(--cf-color-info);
+  border-radius: 0 var(--cf-radius-md) var(--cf-radius-md) 0;
+  padding: var(--cf-space-md) var(--cf-space-lg);
+  margin: var(--cf-space-md) 0;
+  font-size: 26px;
+}
+
+.reveal .callout-success { border-left-color: var(--cf-color-success); }
+.reveal .callout-warning { border-left-color: var(--cf-color-warning); }
+.reveal .callout-danger  { border-left-color: var(--cf-color-danger); }
+
+.reveal .callout .callout-title {
+  font-weight: var(--cf-font-weight-semibold);
+  margin-bottom: var(--cf-space-xs);
+}
+
+/* ── Badge ── */
+
+.reveal .badge {
+  display: inline-block;
+  padding: 0.2em 0.65em;
+  border-radius: var(--cf-radius-full);
+  font-size: 22px;
+  font-weight: var(--cf-font-weight-semibold);
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.reveal .badge-blue    { background: rgba(16,222,255,0.15);  color: var(--cf-color-info); }
+.reveal .badge-green   { background: rgba(0,255,181,0.15);   color: var(--cf-color-success); }
+.reveal .badge-yellow  { background: rgba(251,191,36,0.15);  color: var(--cf-color-warning); }
+.reveal .badge-red     { background: rgba(248,113,113,0.15); color: var(--cf-color-danger); }
+.reveal .badge-purple  { background: rgba(160,69,148,0.15);  color: var(--cf-color-accent); }
+.reveal .badge-acid    { background: rgba(196,255,53,0.15);  color: var(--cf-color-acid); }
+.reveal .badge-pink    { background: rgba(254,122,246,0.15); color: var(--cf-color-pink-bright); }
+
+/* ── Pill (status indicator) ── */
+
+.reveal .pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--cf-space-xs);
+  padding: 0.2em 0.75em;
+  border-radius: var(--cf-radius-full);
+  font-size: 22px;
+  font-weight: var(--cf-font-weight-medium);
+}
+
+.reveal .pill::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.reveal .pill-active  { color: var(--cf-color-success); background: rgba(74,222,128,0.1); }
+.reveal .pill-pending { color: var(--cf-color-warning); background: rgba(251,191,36,0.1); }
+.reveal .pill-error   { color: var(--cf-color-danger);  background: rgba(248,113,113,0.1); }
+
+/* ── Step List (horizontal) ── */
+
+.reveal .step-list {
+  display: flex;
+  gap: var(--cf-space-md);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: step;
+}
+
+.reveal .step-list > * {
+  flex: 1;
+  background: var(--cf-color-surface);
+  border-radius: var(--cf-radius-md);
+  padding: var(--cf-space-md);
+  border-top: 3px solid var(--cf-color-accent);
+  counter-increment: step;
+}
+
+.reveal .step-list > *::before {
+  content: counter(step);
+  display: block;
+  font-size: 22px;
+  font-weight: var(--cf-font-weight-bold);
+  color: var(--cf-color-accent);
+  margin-bottom: var(--cf-space-xs);
+}
+
+/* ── Step List (vertical) ── */
+
+.reveal .step-list-vertical {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: step;
+}
+
+.reveal .step-list-vertical > * {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  gap: var(--cf-space-md);
+  padding: var(--cf-space-md) 0;
+  border-bottom: 1px solid var(--cf-color-border-subtle);
+  counter-increment: step;
+  align-items: start;
+}
+
+.reveal .step-list-vertical > *:last-child {
+  border-bottom: none;
+}
+
+.reveal .step-list-vertical > *::before {
+  content: counter(step);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--cf-color-accent);
+  color: var(--cf-color-text-inverse);
+  font-size: 26px;
+  font-weight: var(--cf-font-weight-bold);
+}
+
+/* ── Timeline ── */
+
+.reveal .timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  padding-left: var(--cf-space-xl);
+}
+
+.reveal .timeline::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: var(--cf-color-border);
+}
+
+.reveal .timeline > * {
+  position: relative;
+  margin-bottom: var(--cf-space-lg);
+}
+
+.reveal .timeline > *::before {
+  content: '';
+  position: absolute;
+  left: calc(-1 * var(--cf-space-xl) + 3px);
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--cf-color-accent);
+  border: 2px solid var(--cf-color-bg);
+}
+
+.reveal .timeline .date {
+  font-size: 22px;
+  color: var(--cf-color-text-muted);
+  font-weight: var(--cf-font-weight-medium);
+}
+
+/* ── Comparison (side by side) ── */
+
+.reveal .comparison {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--cf-space-lg);
+}
+
+.reveal .comparison > .before,
+.reveal .comparison > .after {
+  padding: var(--cf-space-lg);
+  border-radius: var(--cf-radius-lg);
+}
+
+.reveal .comparison > .before {
+  background: rgba(248,113,113,0.08);
+  border: 1px solid rgba(248,113,113,0.2);
+}
+
+.reveal .comparison > .after {
+  background: rgba(74,222,128,0.08);
+  border: 1px solid rgba(74,222,128,0.2);
+}
+
+.reveal .comparison .comparison-label {
+  font-size: 22px;
+  font-weight: var(--cf-font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--cf-space-sm);
+}
+
+.reveal .comparison .before .comparison-label { color: var(--cf-color-danger); }
+.reveal .comparison .after .comparison-label  { color: var(--cf-color-success); }
+
+/* ── Code Block with Label ── */
+
+.reveal .code-block {
+  text-align: left;
+}
+
+.reveal .code-block .code-label {
+  font-size: 22px;
+  color: var(--cf-color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: var(--cf-font-weight-semibold);
+  margin-bottom: var(--cf-space-sm);
+}
+
+/* ── Avatar ── */
+
+.reveal .avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--cf-color-border);
+}
+
+.reveal .avatar-lg {
+  width: 96px;
+  height: 96px;
+}
+
+.reveal .avatar-sm {
+  width: 40px;
+  height: 40px;
+}
+
+/* ── Progress Bar ── */
+
+.reveal .progress-bar {
+  background: var(--cf-color-surface);
+  border-radius: var(--cf-radius-full);
+  height: 8px;
+  overflow: hidden;
+  margin: var(--cf-space-sm) 0;
+}
+
+.reveal .progress-bar .fill {
+  height: 100%;
+  border-radius: var(--cf-radius-full);
+  background: var(--cf-color-accent);
+  transition: width var(--cf-transition-slow);
+}
+
+.reveal .progress-bar .fill.brand   { background: var(--cf-color-brand); }
+.reveal .progress-bar .fill.success { background: var(--cf-color-success); }
+.reveal .progress-bar .fill.warning { background: var(--cf-color-warning); }
+.reveal .progress-bar .fill.danger  { background: var(--cf-color-danger); }
+
+/* ── Tag List ── */
+
+.reveal .tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--cf-space-sm);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.reveal .tag-list li {
+  margin: 0;
+}
+
+/* ── Divider with Label ── */
+
+.reveal .divider {
+  display: flex;
+  align-items: center;
+  gap: var(--cf-space-md);
+  margin: var(--cf-space-lg) 0;
+  color: var(--cf-color-text-subtle);
+  font-size: 22px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.reveal .divider::before,
+.reveal .divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--cf-color-border);
+}
+
+/* ── Icon Text Row ── */
+
+.reveal .icon-row {
+  display: flex;
+  gap: var(--cf-space-xl);
+  align-items: center;
+}
+
+.reveal .icon-row .icon-item {
+  display: flex;
+  align-items: center;
+  gap: var(--cf-space-sm);
+  font-size: 26px;
+}
+
+/* ── Flow Diagram (horizontal) ── */
+
+.reveal .flow {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  justify-content: center;
+}
+
+.reveal .flow-step {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+/* ── Flow Grid (multi-row snake with perfect alignment) ── */
+
+.reveal .flow-grid {
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  row-gap: 4px;
+  column-gap: 0;
+}
+
+.reveal .flow-node {
+  background: var(--cf-color-surface);
+  border: 1px solid var(--cf-color-border);
+  border-radius: 12px;
+  padding: 24px 28px;
+  text-align: center;
+  min-width: 120px;
+  max-width: 280px;
+  flex-shrink: 1;
+}
+
+.reveal .flow-node h4 {
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.reveal .flow-node p {
+  font-size: 22px;
+  color: #b8b0c4;
+  margin-bottom: 0;
+}
+
+.reveal .flow-node.accent {
+  border-color: #C4FF35;
+  background: rgba(196, 255, 53, 0.08);
+}
+
+.reveal .flow-node.highlight {
+  border-color: #A04594;
+  background: rgba(160, 69, 148, 0.08);
+}
+
+.reveal .flow-node.success {
+  border-color: #00FFB5;
+  background: rgba(0, 255, 181, 0.08);
+}
+
+.reveal .flow-arrow {
+  color: #C4FF35;
+  font-size: 32px;
+  padding: 0 12px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+/* Hide arrows by default inside flow containers that use fragments,
+   so they don't show before their adjacent node appears.
+   The arrow must also be a .fragment, or inside a .flow-step.fragment */
+.reveal .flow-grid .flow-arrow:not(.fragment):not(.visible),
+.reveal .flow-vertical .flow-arrow:not(.fragment):not(.visible) {
+  visibility: hidden;
+  opacity: 0;
+}
+
+/* Show arrows when all fragments are revealed (slide fully visible) */
+.reveal .flow-grid:not(:has(.fragment:not(.visible))) .flow-arrow,
+.reveal .flow-vertical:not(:has(.fragment:not(.visible))) .flow-arrow {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* ── Flow Diagram (vertical) ── */
+
+.reveal .flow-vertical {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  max-height: 800px;
+}
+
+.reveal .flow-vertical .flow-node {
+  padding: 16px 24px;
+  min-width: 100px;
+}
+
+.reveal .flow-vertical .flow-node h4 {
+  font-size: 32px !important;
+}
+
+.reveal .flow-vertical .flow-node p {
+  font-size: 18px;
+}
+
+.reveal .flow-vertical .flow-arrow {
+  padding: 4px 0;
+  transform: none;
+}
+
+/* ── Flow Diagram (branching — node with multiple outputs) ── */
+
+.reveal .flow-branch {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}
+
+.reveal .flow-branch > * {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+}
+
+.reveal .flow-branch .flow-node {
+  flex: 1;
+}

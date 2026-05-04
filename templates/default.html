@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="./node_modules/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="./node_modules/reveal.js/plugin/highlight/monokai.css">
+  <link rel="stylesheet" href="./src/index.css">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      {{slides}}
+    </div>
+  </div>
+  <script src="./cf-slides.config.js"></script>
+  <script src="./node_modules/reveal.js/dist/reveal.js"></script>
+  <script src="./node_modules/reveal.js/plugin/highlight/highlight.js"></script>
+  <script src="./node_modules/reveal.js/plugin/markdown/markdown.js"></script>
+  <script src="./node_modules/reveal.js/plugin/notes/notes.js"></script>
+  <script>
+    var cfg = window.CF_SLIDES_CONFIG || {};
+    Reveal.initialize({
+      width: cfg.width || 1920,
+      height: cfg.height || 1080,
+      margin: cfg.margin != null ? cfg.margin : 0,
+      minScale: cfg.minScale || 0.2,
+      maxScale: cfg.maxScale || 2.0,
+      hash: cfg.hash != null ? cfg.hash : true,
+      history: cfg.history != null ? cfg.history : true,
+      transition: cfg.transition || 'fade',
+      transitionSpeed: cfg.transitionSpeed || 'default',
+      backgroundTransition: cfg.backgroundTransition || 'fade',
+      center: false,
+      controls: cfg.controls != null ? cfg.controls : true,
+      progress: cfg.progress != null ? cfg.progress : true,
+      slideNumber: cfg.slideNumber != null ? cfg.slideNumber : false,
+      showSlideNumber: cfg.showSlideNumber || 'all',
+      jumpToSlide: cfg.jumpToSlide != null ? cfg.jumpToSlide : true,
+      loop: cfg.loop || false,
+      plugins: [RevealHighlight, RevealMarkdown, RevealNotes],
+    }).then(function () {
+      var bar = document.createElement('div');
+      bar.className = 'acid-bar-overlay';
+      document.querySelector('.reveal').appendChild(bar);
+      function sync() {
+        var slide = Reveal.getCurrentSlide();
+        bar.style.display = slide && slide.hasAttribute('data-acid-bar') ? 'block' : 'none';
+      }
+      Reveal.on('slidechanged', sync);
+      sync();
+
+      var size = cfg.controlsSize || 'small';
+      var controls = document.querySelector('.reveal .controls');
+      if (controls) controls.setAttribute('data-controls-size', size);
+    });
+  </script>
+</body>
+</html>

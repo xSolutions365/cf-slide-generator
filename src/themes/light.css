@@ -1,0 +1,63 @@
+/*
+ * Light Theme Variant
+ * Usage: add data-theme="light" to <section> element.
+ */
+
+.reveal section[data-theme="light"] {
+  --cf-color-bg: #FFFFFF;
+  --cf-color-bg-alt: #F2F2F2;
+  --cf-color-surface: #F2F2F2;
+  --cf-color-surface-raised: #e4e0ea;
+  --cf-color-border: #d0c9db;
+  --cf-color-border-subtle: #F2F2F2;
+}
+
+.reveal .slides section[data-theme="light"] h1,
+.reveal .slides section[data-theme="light"] h2,
+.reveal .slides section[data-theme="light"] h3,
+.reveal .slides section[data-theme="light"] h4 {
+  color: #24004C !important;
+}
+
+.reveal .slides section[data-theme="light"] p,
+.reveal .slides section[data-theme="light"] li,
+.reveal .slides section[data-theme="light"] td,
+.reveal .slides section[data-theme="light"] span,
+.reveal .slides section[data-theme="light"] > * {
+  color: #0A0019;
+}
+
+.reveal .slides section[data-theme="light"] li::marker {
+  color: #7D2271;
+}
+
+.reveal .slides section[data-theme="light"] .text-muted {
+  color: #4a3d5c !important;
+}
+
+.reveal .slides section[data-theme="light"] pre code {
+  background: #F2F2F2;
+}
+
+.reveal .slides section[data-theme="light"] table th {
+  background: #F2F2F2;
+  color: #24004C !important;
+}
+
+.reveal .slides section[data-theme="light"] table td {
+  color: #0A0019;
+  border-bottom-color: #e4e0ea;
+}
+
+.reveal .slides section[data-theme="light"] :not(pre) > code {
+  background: #F2F2F2;
+  color: #7D2271;
+}
+
+.reveal .slides section[data-theme="light"] .stat-card .number {
+  color: #24004C;
+}
+
+.reveal .slides section[data-theme="light"] .stat-card .label {
+  color: #0A0019;
+}

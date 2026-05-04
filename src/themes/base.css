@@ -1,0 +1,273 @@
+/*
+ * Base Theme
+ *
+ * Global resets and typography applied to all slides.
+ * Uses explicit values with !important where needed to override reveal.js defaults.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@700&family=Montserrat:wght@300;500;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ── Global Resets ── */
+
+.reveal {
+  --r-controls-color: #C4FF35;
+}
+
+.reveal .slides {
+  text-align: left;
+}
+
+/* Prevent reveal.js from adding viewport margin in fullscreen */
+.reveal.has-dark-background .slide-background,
+.reveal .slide-background {
+  background-color: transparent;
+}
+
+.reveal .slides section {
+  padding: 80px 100px;
+  box-sizing: border-box;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.reveal .slides section > * {
+  color: #F2F2F2;
+}
+
+
+/* ── Headings ── */
+
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4 {
+  font-family: 'Syne', sans-serif !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  text-transform: none;
+  text-align: left;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.reveal h1 {
+  font-size: 96px;
+  margin-bottom: 30px;
+}
+
+.reveal h2 {
+  font-size: 76px;
+  margin-bottom: 30px;
+}
+
+.reveal h3 {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.reveal h4 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+/* ── Body Text ── */
+
+.reveal p,
+.reveal li,
+.reveal td,
+.reveal span {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  color: #F2F2F2;
+}
+
+.reveal p {
+  line-height: 1.5;
+  margin-bottom: 16px;
+  font-size: 32px;
+}
+
+.reveal .text-muted { color: #b8b0c4 !important; }
+.reveal .text-subtle { color: #7a7088 !important; }
+.reveal .text-brand { color: #C4FF35 !important; }
+.reveal .text-accent { color: #A04594 !important; }
+.reveal .text-success { color: #00FFB5 !important; }
+.reveal .text-warning { color: #fbbf24 !important; }
+.reveal .text-danger { color: #f87171 !important; }
+.reveal .text-white { color: #FFFFFF !important; }
+.reveal .text-center { text-align: center; }
+.reveal .text-sm { font-size: 26px; }
+.reveal .text-xs { font-size: 20px; }
+.reveal .text-lg { font-size: 40px; }
+.reveal .text-xl { font-size: 48px; }
+
+/* ── Font weight utilities ── */
+
+.reveal .font-light { font-weight: 300 !important; }
+.reveal .font-medium { font-weight: 500 !important; }
+.reveal .font-bold { font-weight: 700 !important; }
+
+/* ── Lists ── */
+
+.reveal ul,
+.reveal ol {
+  text-align: left;
+  margin-left: 30px;
+  line-height: 1.7;
+}
+
+.reveal li {
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+.reveal li::marker {
+  color: #C4FF35;
+}
+
+/* ── Code ── */
+
+.reveal pre {
+  width: 100%;
+  margin: 24px 0;
+  box-shadow: none;
+  border-radius: 12px;
+  border: 1px solid #3a1166;
+}
+
+.reveal pre code {
+  padding: 24px;
+  font-size: 22px;
+  line-height: 1.6;
+  max-height: 500px;
+  border-radius: 12px;
+  background: #24004C;
+}
+
+.reveal code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.reveal :not(pre) > code {
+  background: #24004C;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  font-size: 0.85em;
+  color: #FE7AF6;
+}
+
+/* ── Blockquote ── */
+
+.reveal blockquote {
+  background: #24004C;
+  border-left: 4px solid #A04594;
+  padding: 20px 30px;
+  border-radius: 0 8px 8px 0;
+  margin: 24px 0;
+  font-style: italic;
+  width: auto;
+  box-shadow: none;
+}
+
+.reveal blockquote p {
+  margin-bottom: 0;
+  color: #F2F2F2;
+}
+
+/* ── Tables ── */
+
+.reveal table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 28px;
+  margin: 24px 0;
+}
+
+.reveal table th {
+  background: #24004C;
+  color: #FFFFFF !important;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  padding: 14px 20px;
+  text-align: left;
+  border-bottom: 2px solid #3a1166;
+}
+
+.reveal table td {
+  padding: 14px 20px;
+  border-bottom: 1px solid #24004C;
+  color: #F2F2F2;
+}
+
+.reveal table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ── Images ── */
+
+.reveal img {
+  border-radius: 8px;
+  max-width: 100%;
+}
+
+.reveal img.logo,
+.reveal img.logo-sm,
+.reveal .slide-footer img {
+  border-radius: 0 !important;
+  object-fit: contain !important;
+}
+
+/* ── Horizontal Rule ── */
+
+.reveal hr {
+  border: none;
+  border-top: 1px solid #3a1166;
+  margin: 40px 0;
+}
+
+/* ── Speaker Notes Indicator ── */
+
+.reveal .speaker-notes-indicator {
+  display: none;
+}
+
+/* ── Slide Number ── */
+
+.reveal .slide-number {
+  right: auto;
+  left: 16px;
+  bottom: 16px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #b8b0c4;
+}
+
+/* ── Navigation Arrows ── */
+
+.reveal .controls {
+  color: #C4FF35 !important;
+}
+
+.reveal .controls[data-controls-size="small"] {
+  font-size: 6px !important;
+}
+
+.reveal .controls[data-controls-size="medium"] {
+  font-size: 8px !important;
+}
+
+/* ── Progress Bar ── */
+
+.reveal .progress span {
+  background: #C4FF35;
+}
+
+/* ── Print ── */
+
+@media print {
+  .reveal .slides section {
+    page-break-inside: avoid;
+  }
+}

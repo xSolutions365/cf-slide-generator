@@ -1,0 +1,133 @@
+/*
+ * Design Tokens — CreateFuture Brand
+ *
+ * All visual decisions flow through these variables.
+ * Override :root to create a new theme variant.
+ * Tokens follow the naming: --cf-{category}-{property}-{variant}
+ *
+ * Color palette hierarchy:
+ *   Level 1 (Core)  — use everywhere
+ *   Level 2 (Pink)  — use sometimes, in small amounts
+ *   Level 3 (Teal/Blue) — use rarely
+ */
+
+:root {
+  /* ── Level 1: Core Colors ── */
+  --cf-color-carbon: #0A0019;
+  --cf-color-midnight: #24004C;
+  --cf-color-acid: #C4FF35;
+  --cf-color-white: #FFFFFF;
+  --cf-color-cloud: #F2F2F2;
+
+  /* ── Level 2: Pink (use sparingly) ── */
+  --cf-color-pink-dark: #7D2271;
+  --cf-color-pink-medium: #A04594;
+  --cf-color-pink-bright: #FE7AF6;
+
+  /* ── Level 3: Teal & Blue (use rarely) ── */
+  --cf-color-green-dark: #007D8A;
+  --cf-color-green-bright: #00FFB5;
+  --cf-color-blue-dark: #0F8BAF;
+  --cf-color-blue-bright: #10DEFF;
+
+  /* ── Semantic Mappings ── */
+  --cf-color-brand: var(--cf-color-acid);
+  --cf-color-brand-light: #d4ff6a;
+  --cf-color-brand-dark: #9ad600;
+
+  --cf-color-accent: var(--cf-color-pink-medium);
+  --cf-color-accent-light: var(--cf-color-pink-bright);
+  --cf-color-accent-dark: var(--cf-color-pink-dark);
+
+  /* ── Surface Colors (dark mode default) ── */
+  --cf-color-bg: var(--cf-color-carbon);
+  --cf-color-bg-alt: var(--cf-color-midnight);
+  --cf-color-surface: var(--cf-color-midnight);
+  --cf-color-surface-raised: #3a1166;
+  --cf-color-border: #3a1166;
+  --cf-color-border-subtle: var(--cf-color-midnight);
+
+  /* ── Text Colors ── */
+  --cf-color-text: var(--cf-color-cloud);
+  --cf-color-text-heading: var(--cf-color-white);
+  --cf-color-text-muted: #b8b0c4;
+  --cf-color-text-subtle: #7a7088;
+  --cf-color-text-inverse: var(--cf-color-carbon);
+
+  /* ── Semantic Colors ── */
+  --cf-color-success: var(--cf-color-green-bright);
+  --cf-color-warning: #fbbf24;
+  --cf-color-danger: #f87171;
+  --cf-color-info: var(--cf-color-blue-bright);
+
+  /* ── Typography ── */
+  --cf-font-heading: 'Syne', sans-serif;
+  --cf-font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --cf-font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+
+  --cf-font-size-xs: 0.65em;
+  --cf-font-size-sm: 0.8em;
+  --cf-font-size-base: 1em;
+  --cf-font-size-lg: 1.2em;
+  --cf-font-size-xl: 1.5em;
+  --cf-font-size-2xl: 2em;
+  --cf-font-size-3xl: 2.5em;
+  --cf-font-size-4xl: 3.5em;
+
+  --cf-font-weight-light: 300;
+  --cf-font-weight-normal: 300;
+  --cf-font-weight-medium: 500;
+  --cf-font-weight-semibold: 700;
+  --cf-font-weight-bold: 700;
+
+  --cf-line-height-tight: 1.1;
+  --cf-line-height-normal: 1.5;
+  --cf-line-height-relaxed: 1.7;
+
+  /* ── Spacing ── */
+  --cf-space-xs: 0.25rem;
+  --cf-space-sm: 0.5rem;
+  --cf-space-md: 1rem;
+  --cf-space-lg: 1.5rem;
+  --cf-space-xl: 2rem;
+  --cf-space-2xl: 3rem;
+  --cf-space-3xl: 4rem;
+
+  /* ── Borders ── */
+  --cf-radius-sm: 4px;
+  --cf-radius-md: 8px;
+  --cf-radius-lg: 12px;
+  --cf-radius-xl: 16px;
+  --cf-radius-full: 999px;
+
+  /* ── Shadows ── */
+  --cf-shadow-sm: 0 1px 2px rgba(10, 0, 25, 0.4);
+  --cf-shadow-md: 0 4px 12px rgba(10, 0, 25, 0.4);
+  --cf-shadow-lg: 0 8px 24px rgba(10, 0, 25, 0.5);
+
+  /* ── Transitions ── */
+  --cf-transition-fast: 150ms ease;
+  --cf-transition-normal: 300ms ease;
+  --cf-transition-slow: 500ms ease;
+
+  /* ── reveal.js integration (maps tokens → reveal vars) ── */
+  --r-background-color: var(--cf-color-bg);
+  --r-main-color: #F2F2F2;
+  --r-main-font: 'Montserrat', sans-serif;
+  --r-main-font-size: 36px;
+  --r-heading-color: #FFFFFF;
+  --r-heading-font: 'Syne', sans-serif;
+  --r-heading-font-weight: 700;
+  --r-heading-line-height: 1.1;
+  --r-heading-letter-spacing: -0.02em;
+  --r-heading1-size: 96px;
+  --r-heading2-size: 76px;
+  --r-heading3-size: 48px;
+  --r-heading4-size: 36px;
+  --r-link-color: #C4FF35;
+  --r-link-color-hover: #d4ff6a;
+  --r-selection-background-color: #7D2271;
+  --r-selection-color: #fff;
+  --r-code-font: var(--cf-font-mono);
+  --r-block-margin: 20px;
+}
